@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pasar Malam Rush — an original Indonesian night-market arcade game: run a gerobak, serve 6 customer types across 10 stalls, catch 5 power-ups, chase off the Preman Pasar boss.">
+<title>Pasar Malam Rush — 10 stalls, 6 customers, 5 power-ups, 2 bosses</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #140a1e;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game {
+    display: block;
+    background: #1c1440;
+    image-rendering: auto;
+    box-shadow: 0 0 60px rgba(255, 217, 77, 0.12);
+  }
+  #hint {
+    position: fixed;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    color: #d8c49a;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    opacity: 0.75;
+    user-select: none;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="hint">← → atau mouse untuk gerak &nbsp;•&nbsp; 1 / 2 / 3 sajikan hidangan &nbsp;•&nbsp; P jeda &nbsp;•&nbsp; R mulai lagi &nbsp;•&nbsp; M bisu</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
